@@ -30,12 +30,12 @@ The software will be updated incrementally as bugs are discovered and the legacy
 Installing the legacy PHPExcel library is very simple: just download the <a href="https://github.com/marjuanm/phpexcel-legacy/archive/refs/heads/main.zip">latest released version</a>, unzip it, and place the files in the folder where you intend to install the library (for example, `xls`). Then, in the `.php` file from which you will be including the legacy PHPExcel library, add the following:
 
 require("PHPExcel.php");
- 
- $cacheMethod = PHPExcel_CachedObjectStorageFactory::cache_in_memory_gzip;
- $cacheSettings = array('memoryCacheSize ' => '256MB');
- PHPExcel_Settings::setCacheStorageMethod($cacheMethod, $cacheSettings);
+
+$cacheMethod = PHPExcel_CachedObjectStorageFactory::cache_in_memory_gzip;
+$cacheSettings = array('memoryCacheSize ' => '256MB');
+PHPExcel_Settings::setCacheStorageMethod($cacheMethod, $cacheSettings);
 	      
- $excel = new PHPExcel();
+$excel = new PHPExcel();
 
 Continue configuring your library just as you did with PHPExcel, as the way it functions is exactly the same. However, it's important to note that errors will **likely** arise when using the full range of legacy PHPExcel functionality in PHP 8+.
 
