@@ -32,7 +32,9 @@ Installing the legacy PHPExcel library is very simple: just download the <a href
 require("PHPExcel.php");
 
 $cacheMethod = PHPExcel_CachedObjectStorageFactory::cache_in_memory_gzip;
+<br>
 $cacheSettings = array('memoryCacheSize ' => '256MB');
+<br>
 PHPExcel_Settings::setCacheStorageMethod($cacheMethod, $cacheSettings);
 	      
 $excel = new PHPExcel();
