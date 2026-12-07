@@ -1,23 +1,31 @@
 <p align="center">
-    <img src="https://www.busquedaweb.com/openprojects/phpexcel-legacy/logo.png?v=1" width="auto" height="331" alt="PHPExcel legacy"></a><br>
-    <a href="https://github.com/marjuanm/phpexcel-legacy/blob/main/CHANGELOG"><img src="https://www.busquedaweb.com/openprojects/phpexcel-legacy/release.png?v=1" height="20" alt="Release version"></a>
+    <img src="https://www.busquedaweb.com/openprojects/phpexcel-legacy/logo.png?v=2" width="auto" height="331" alt="PHPExcel legacy"></a><br>
+    <a href="https://github.com/marjuanm/phpexcel-legacy/blob/main/CHANGELOG"><img src="https://www.busquedaweb.com/openprojects/phpexcel-legacy/release.png?v=2" height="20" alt="Release version"></a>
     <a href="https://github.com/marjuanm/phpexcel-legacy/archive/refs/heads/main.zip"><img src="https://www.busquedaweb.com/openprojects/phpexcel-legacy/download.png?v=2" height="20" alt="Download current version"></a>
     <a href="https://github.com/marjuanm/phpexcel-legacy/blob/main/LICENSE"><img src="https://www.busquedaweb.com/openprojects/phpexcel-legacy/license.png" height="20" alt="Project's license"></a>
     <a href="https://github.com/marjuanm/phpexcel-legacy/Examples" target="_blank"><img src="https://www.busquedaweb.com/openprojects/phpexcel-legacy/examples.png" height="20" alt="Examples"></a>
 </p>
 
 # What is PHPExcel legacy?
-**PHPExcel legacy** is a maintenance project for the <a href="https://github.com/PHPOffice/PHPExcel" target="_blank">PHPExcel library</a>. It's important to note, however, that this library is currently **discontinued**; users are encouraged to switch to its successor, **PhpSpreadsheet**.
+**PHPExcel Legacy** is a maintenance project for the <a href="https://github.com/PHPOffice/PHPExcel" target="_blank">PHPExcel library</a>. It should be noted, however, that this library is currently **discontinued**; users are advised to migrate to its successor, **PhpSpreadsheet**.
 
-Nevertheless, I have chosen to maintain and update this library to ensure compatibility with PHP 8+, given that the original PHPExcel only functions with PHP 5 (and similar) versions. The goal of this project is to modernize PHPExcel and gradually complete its migration to PHP 8+.
+Nevertheless, I have decided to maintain and update this library to ensure compatibility with PHP 8+, given that the original version of PHPExcel only works with PHP 5 (and similar versions). The goal of this project is to modernize PHPExcel and gradually complete its migration to PHP 8+.
 
-At present, it's capable of creating basic Excel files in a PHP 8+ environment; however, this has only been tested with older Office formats. It has not been fully tested with modern file formats or current features.
+Currently, it allows for the creation of basic Excel files in a PHP 8+ environment. It supports both XLS and XLSX formats, but as it has only been tested with basic features, there is no guarantee that all the code required to generate these files will function perfectly. Fixes will be implemented incrementally, and the transition to PHP 8+ will continue over time.
 
-The intention is not to keep the library up-to-date with the latest standards, but rather to provide continuity for legacy applications—specifically those that cannot or don't wish to migrate or rewrite their code, yet still require a way to export data into the Microsoft Excel format.
+The intention is not to keep the library up to date with the latest standards, but rather to provide continuity for legacy applications—specifically those that cannot or choose not to migrate or rewrite their code—yet still require a way to export data into Microsoft Excel format.
 
-# 🚀 Updates for the latest version (0.1.1):
+Consequently, **PHPExcel Legacy will not be synchronized with PhpSpreadsheet** or any other library offering a broad range of features for handling Microsoft Excel files. That said, code that fixes bugs without breaking existing PHPExcel functionality may potentially be incorporated; the objective is facilitate the modernization of older projects that relied on the classic PHPExcel, allowing for a seamless transition to the new environment with little to no code modification.
 
-Minor update: only the structure of the files that were updated has been formatted to ensure compatibility with PHP 8+.
+Should a specific modern feature of Microsoft Excel formats be in high demand—and currently absent from PHPExcel Legacy—it *might* be added to the library, though nothing has been decided at this stage.
+
+# 🚀 Updates for the latest version (0.1.2):
+
+In this version, some legacy code dating back to PHP 5 was identified; while it did not prevent the creation of XLS files, it triggered warning messages (which had gone unnoticed on some of the servers used for testing).
+
+This code has been corrected, and the warning messages no longer appear. PHPExcel Legacy has been successfully tested on PHP 8.2 and 8.3, and is capable of generating both XLS and XLSX files without any issues.
+
+**NOTE:** At present, the generated files are very basic. It's likely that further errors and warnings will emerge as the software is tested with more advanced features natively supported by PHPExcel.
 
 # 📋 License:
 
@@ -31,23 +39,33 @@ Installing the legacy PHPExcel library is very simple: just download the <a href
 
 require("PHPExcel.php");
 
+Now also possible to install PHPExcel Legacy via `Composer`. Simply use the [**Laragon terminal**](https://laragon.org/download) — or any other system that allows for the installation of libraries using Composer—and enter the following command:
+
+composer require marjuanm/phpexcel-legacy
+
+Composer will download PHPExcel-Legacy and required files into the vendor directory, creating the necessary configuration and autoload files. Once the installation is complete, include Composer's autoloader in your PHP script:
+
+require __DIR__ . '/vendor/autoload.php';
+
+**That's it!** You can now use PHPExcel-Legacy in your project without manually including its individual PHP files. We will now allocate sufficient resources to the library to begin creating a new Excel document (this is optional).
+
 $cacheMethod = PHPExcel_CachedObjectStorageFactory::cache_in_memory_gzip;
 <br>
 $cacheSettings = array('memoryCacheSize ' => '256MB');
 <br>
 PHPExcel_Settings::setCacheStorageMethod($cacheMethod, $cacheSettings);
-	      
+
+And we proceed to create the document using the native functionality of PHPExcel:
+
 $excel = new PHPExcel();
 <br>
 $writer = PHPExcel_IOFactory::createWriter($excel, "Excel5");
+//$writer = PHPExcel_IOFactory::createWriter($excel, "Excel2007"); /* Use this if you want to use the XLSX format */
 <br><br>
 // Your code
 <br><br>
 $writer->save("test.xls");
-
-Continue configuring your library just as you did with PHPExcel, as the way it functions is exactly the same. However, it's important to note that errors will **likely** arise when using the full range of legacy PHPExcel functionality in PHP 8+.
-
-These errors will be addressed gradually as they are discovered and the legacy code is tested. **We ask for your patience.**
+//$writer->save("test.xls"); /* Ouput in XLSX format */
 
 # ❤️ Donations & community support
 
