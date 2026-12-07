@@ -39,13 +39,15 @@ Installing the legacy PHPExcel library is very simple: just download the <a href
 
 require("PHPExcel.php");
 
-Now also possible to install PHPExcel Legacy via `Composer`. Simply use the [**Laragon terminal**](https://laragon.org/download) — or any other system that allows for the installation of libraries using Composer—and enter the following command:
+Now also possible to install PHPExcel Legacy via `Composer`. Simply use the [**Laragon terminal**](https://laragon.org/download)—or any other system that allows for the installation of libraries using Composer—and enter the following command:
 
 composer require marjuanm/phpexcel-legacy
 
 Composer will download PHPExcel-Legacy and required files into the vendor directory, creating the necessary configuration and autoload files. Once the installation is complete, include Composer's autoloader in your PHP script:
 
+```php
 require __DIR__ . '/vendor/autoload.php';
+```
 
 **That's it!** You can now use PHPExcel-Legacy in your project without manually including its individual PHP files. We will now allocate sufficient resources to the library to begin creating a new Excel document (this is optional).
 
