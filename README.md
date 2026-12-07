@@ -38,6 +38,12 @@ $cacheSettings = array('memoryCacheSize ' => '256MB');
 PHPExcel_Settings::setCacheStorageMethod($cacheMethod, $cacheSettings);
 	      
 $excel = new PHPExcel();
+<br>
+$writer = PHPExcel_IOFactory::createWriter($excel, "Excel5");
+<br>
+... your source ...
+<br>
+$writer->save("test.xls");
 
 Continue configuring your library just as you did with PHPExcel, as the way it functions is exactly the same. However, it's important to note that errors will **likely** arise when using the full range of legacy PHPExcel functionality in PHP 8+.
 
