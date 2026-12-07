@@ -51,6 +51,12 @@
 // */
 class PHPExcel_Writer_Excel5_Parser
 {
+	
+		// Custom properties
+		private $ptg;
+		private $functions;
+		
+		
     /**    Constants                */
     // Sheet title in unquoted form
     // Invalid sheet title characters cannot occur in the sheet title:

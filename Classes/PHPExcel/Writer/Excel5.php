@@ -27,6 +27,12 @@
  */
 class PHPExcel_Writer_Excel5 extends PHPExcel_Writer_Abstract implements PHPExcel_Writer_IWriter
 {
+	
+		// Custom properties
+		private $writerWorkbook;
+		private $writerWorksheets = array();
+		
+		
     /**
      * PHPExcel object
      *

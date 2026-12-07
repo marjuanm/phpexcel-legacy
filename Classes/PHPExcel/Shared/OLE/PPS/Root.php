@@ -30,6 +30,13 @@
 class PHPExcel_Shared_OLE_PPS_Root extends PHPExcel_Shared_OLE_PPS
 {
 
+		// Custom properties
+		private $_tempDir;
+		private $_BIG_BLOCK_SIZE;
+		private $_SMALL_BLOCK_SIZE;
+		private $_FILEH_;
+		
+		
     /**
      * Directory for temporary files
      * @var string
@@ -43,7 +50,6 @@ class PHPExcel_Shared_OLE_PPS_Root extends PHPExcel_Shared_OLE_PPS
     public function __construct($time_1st, $time_2nd, $raChild)
     {
         $this->_tempDir = PHPExcel_Shared_File::sys_get_temp_dir();
-
         parent::__construct(null, PHPExcel_Shared_OLE::Asc2Ucs('Root Entry'), PHPExcel_Shared_OLE::OLE_PPS_TYPE_ROOT, null, null, null, $time_1st, $time_2nd, null, $raChild);
     }
 

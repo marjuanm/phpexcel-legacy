@@ -1,3 +1,7 @@
+0.1.2
+
+- The class was tested in Laragon using PHP 8.3, and several warnings appeared when creating XLS 5 and 2007 files. While these did not prevent the Excel files from being created, the issues have been fixed, and the warnings no longer appear.
+
 0.1.1
 
 - Minor update: only the structure of the files that were updated has been formatted to ensure compatibility with PHP 8+.

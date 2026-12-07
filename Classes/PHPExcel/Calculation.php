@@ -51,6 +51,12 @@ if (!defined('CALCULATION_REGEXP_CELLREF')) {
  */
 class PHPExcel_Calculation
 {
+	
+		// Custom properties
+		private $_debugLog;
+		
+		
+		
     /** Constants                */
     /** Regular Expressions        */
     //    Numeric operand

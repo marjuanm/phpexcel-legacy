@@ -62,6 +62,13 @@
 // */
 class PHPExcel_Writer_Excel5_Xf
 {
+	
+		// Custom properties
+		private $_diag;
+		private $_diag_color;
+		private $_style;
+		
+		
     /**
      * Style XF or a cell XF ?
      *

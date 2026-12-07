@@ -62,6 +62,13 @@
 // */
 class PHPExcel_Writer_Excel5_Worksheet extends PHPExcel_Writer_Excel5_BIFFwriter
 {
+	
+		// Custom properties
+		private $_preCalculateFormulas;
+		private $_print_headers;
+		
+		
+		
     /**
      * Formula parser
      *
