@@ -1,0 +1,35 @@
+###############################################################################
+# PHPExcel-legacy - Git Attributes
+###############################################################################
+
+# All text files are stored as LF.
+* text=auto eol=lf
+
+###############################################################################
+# Source code files
+###############################################################################
+
+*.php         text
+Makefile      text
+*.txt         text
+*.md          text
+*.gitignore   text
+*.gitattributes text
+*.editorconfig text
+LICENSE       text
+
+###############################################################################
+# Binaries
+###############################################################################
+
+*.png         binary
+*.jpg         binary
+*.ico         binary
+
+###############################################################################
+# Ignore to install in composer
+###############################################################################
+/.github export-ignore
+/Images export-ignore
+/README.md export-ignore
+/.gitattributes export-ignore
