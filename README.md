@@ -37,11 +37,15 @@ The software will be updated incrementally as bugs are discovered and the legacy
 
 Installing the legacy PHPExcel library is very simple: just download the <a href="https://github.com/marjuanm/phpexcel-legacy/archive/refs/heads/main.zip">latest released version</a>, unzip it, and place the files in the folder where you intend to install the library (for example, `xls`). Then, in the `.php` file from which you will be including the legacy PHPExcel library, add the following:
 
+```php
 require("PHPExcel.php");
+```
 
 Now also possible to install PHPExcel Legacy via `Composer`. Simply use the [**Laragon terminal**](https://laragon.org/download)—or any other system that allows for the installation of libraries using Composer—and enter the following command:
 
+```php
 composer require marjuanm/phpexcel-legacy
+```
 
 Composer will download PHPExcel-Legacy and required files into the vendor directory, creating the necessary configuration and autoload files. Once the installation is complete, include Composer's autoloader in your PHP script:
 
@@ -51,23 +55,24 @@ require __DIR__ . '/vendor/autoload.php';
 
 **That's it!** You can now use PHPExcel-Legacy in your project without manually including its individual PHP files. We will now allocate sufficient resources to the library to begin creating a new Excel document (this is optional).
 
+```php
 $cacheMethod = PHPExcel_CachedObjectStorageFactory::cache_in_memory_gzip;
-<br>
 $cacheSettings = array('memoryCacheSize ' => '256MB');
-<br>
 PHPExcel_Settings::setCacheStorageMethod($cacheMethod, $cacheSettings);
+```
 
 And we proceed to create the document using the native functionality of PHPExcel:
 
+```php
 $excel = new PHPExcel();
-<br>
 $writer = PHPExcel_IOFactory::createWriter($excel, "Excel5");
 //$writer = PHPExcel_IOFactory::createWriter($excel, "Excel2007"); /* Use this if you want to use the XLSX format */
-<br><br>
+
 // Your code
-<br><br>
+
 $writer->save("test.xls");
 //$writer->save("test.xls"); /* Ouput in XLSX format */
+```
 
 # ❤️ Donations & community support
 
