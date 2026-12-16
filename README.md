@@ -74,6 +74,16 @@ $writer->save("test.xls");
 //$writer->save("test.xls"); /* Ouput in XLSX format */
 ```
 
+# 🤓 How to update the library via Composer
+
+This short tutorial has only been tested using the Laragon terminal, though I assume it will work similarly with other Composer installations.
+
+* Open Laragon.
+* Launch the built-in terminal and type `cd project-path`.
+* Run `composer require marjuanm/phpexcel-legacy:^(version)` (for example, `0.2.0`).
+
+**Done!** The library is now updated within your PHP project folder.
+
 # ❤️ Donations & community support
 
 You may donate any amount you wish—any contribution is greatly appreciated; please select one of the following methods.
