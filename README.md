@@ -19,11 +19,11 @@ Consequently, **PHPExcel Legacy will not be synchronized with PhpSpreadsheet** o
 
 Should a specific modern feature of Microsoft Excel formats be in high demand—and currently absent from PHPExcel Legacy—it *might* be added to the library, though nothing has been decided at this stage.
 
-# 🚀 Updates for the latest version (0.1.2):
+# 🚀 Updates for the latest version (0.2):
 
-In this version, some legacy code dating back to PHP 5 was identified; while it did not prevent the creation of XLS files, it triggered warning messages (which had gone unnoticed on some of the servers used for testing).
+All remaining PHP 5 code has been identified and migrated to PHP 8 version (apparently). If this is true, the next step is identify security vulnerabilities—which are highly likely to exist—within the code; these same vulnerabilities were what led to the abandonment of PHPExcel.
 
-This code has been corrected, and the warning messages no longer appear. PHPExcel Legacy has been successfully tested on PHP 8.2 and 8.3, and is capable of generating both XLS and XLSX files without any issues.
+Naturally, the goal of PHPExcel-Legacy is to continue providing support for the original PHPExcel, while ensuring it remains viable and up to date.
 
 **NOTE:** At present, the generated files are very basic. It's likely that further errors and warnings will emerge as the software is tested with more advanced features natively supported by PHPExcel.
 
