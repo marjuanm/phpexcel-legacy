@@ -13,9 +13,9 @@
 Makefile      text
 *.txt         text
 *.md          text
-*.gitignore   text
-*.gitattributes text
-*.editorconfig text
+.gitignore   text
+.gitattributes text
+.editorconfig text
 LICENSE       text
 
 ###############################################################################
