@@ -3,7 +3,7 @@
     <a href="https://github.com/marjuanm/phpexcel-legacy/blob/main/CHANGELOG"><img src="https://www.busquedaweb.com/openprojects/phpexcel-legacy/release.png?v=2" height="20" alt="Release version"></a>
     <a href="https://github.com/marjuanm/phpexcel-legacy/archive/refs/heads/main.zip"><img src="https://www.busquedaweb.com/openprojects/phpexcel-legacy/download.png?v=2" height="20" alt="Download current version"></a>
     <a href="https://github.com/marjuanm/phpexcel-legacy/blob/main/LICENSE"><img src="https://www.busquedaweb.com/openprojects/phpexcel-legacy/license.png" height="20" alt="Project's license"></a>
-    <a href="https://github.com/marjuanm/phpexcel-legacy/Examples" target="_blank"><img src="https://www.busquedaweb.com/openprojects/phpexcel-legacy/examples.png" height="20" alt="Examples"></a>
+    <a href="https://github.com/marjuanm/phpexcel-legacy#examples" target="_blank"><img src="https://www.busquedaweb.com/openprojects/phpexcel-legacy/examples.png" height="20" alt="Examples"></a>
 </p>
 
 # What is PHPExcel legacy?
@@ -33,7 +33,7 @@ The legacy version of PHPExcel is distributed under the LGPL 2.1 license—the s
 
 The software will be updated incrementally as bugs are discovered and the legacy code is tested for compatibility with PHP 8+. We recommend downloading the latest version to minimize the risk of data loss. Always maintain backups of your important data.
 
-# 💻 Installation and examples:
+# 💻 <a name="examples">Installation and examples:</a>
 
 Installing the legacy PHPExcel library is very simple: just download the <a href="https://github.com/marjuanm/phpexcel-legacy/archive/refs/heads/main.zip">latest released version</a>, unzip it, and place the files in the folder where you intend to install the library (for example, `xls`). Then, in the `.php` file from which you will be including the legacy PHPExcel library, add the following:
 
