@@ -1,3 +1,9 @@
+0.2
+
+- Replace all {} with [], the format were used in PHP 5 versions, but this format is deprecated in PHP 8+.
+
+- All PHP 5 code has (apparently) been migrated to PHP 8. Assuming this is correct, the next steps will be to identify and fix any existing security vulnerabilities—the same issues that led to the abandonment of PHPExcel.
+
 0.1.2
 
 - The class was tested in Laragon using PHP 8.3, and several warnings appeared when creating XLS 5 and 2007 files. While these did not prevent the Excel files from being created, the issues have been fixed, and the warnings no longer appear.
